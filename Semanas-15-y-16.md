@@ -12,3 +12,4 @@
 * Escribir documentación
 * Otras herramientas en el proceso de publicación de datos
 * Escribir documentación acerca de las otras técnicas en el proceso de publicación de datos
+![Imagen](https://github.com/Practicum42-MP-20201/actividad6-planificacionessemanales-JennyPereira/blob/master/5.PNG)
