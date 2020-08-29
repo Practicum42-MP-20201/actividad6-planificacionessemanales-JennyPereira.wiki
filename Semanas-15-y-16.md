@@ -10,7 +10,6 @@
 # Semana 16 (27 de julio - 2 de agosto)
 
 ***
-* Escribir documentación
-* Otras herramientas en el proceso de publicación de datos
-* Escribir documentación acerca de las otras técnicas en el proceso de publicación de datos
-![Imagen](https://github.com/Practicum42-MP-20201/actividad6-planificacionessemanales-JennyPereira/blob/master/5.PNG)
+* Escribir documentación (rectificaciones por parte del tribunal)
+* Retroalimentación de exposición ante el tribunal (reunión con el tutor)
+![Imagen planificacion semana 16](https://github.com/Practicum42-MP-20201/actividad6-planificacionessemanales-JennyPereira/blob/master/Imagen%20Planificaci%C3%B3n%20-%20Semana%2016.PNG)
