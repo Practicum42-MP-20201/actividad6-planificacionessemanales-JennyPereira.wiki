@@ -1,4 +1,4 @@
-# SEMANA 12
+# SEMANA 12 (**29 de junio - 5 julio**)
 ### Hito más importante: 
 OnpenRefine como herramienta para vinculación de datos: 
 
