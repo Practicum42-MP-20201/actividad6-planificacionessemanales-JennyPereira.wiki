@@ -12,7 +12,10 @@ OntoRefine como herramienta para vinculación de datos
 Se logro extender la data con otros servicios de reconciliación
 
 # SEMANA 14 (13 de julio - 19 de julio)
-Explorar virtuoso en proceso de vinculación de datos
+* OntoRefine y otros servicios de reconciliación de datos
+* Redacción de trabajo de titulación con avances hasta la fecha actual
+* Preparar presentación ante tribunal
+* Elaborar infografía de trabajo de titulación
 ![Imagen planificacion semana 14](https://github.com/Practicum42-MP-20201/actividad6-planificacionessemanales-JennyPereira/blob/master/Imagen%20Planificaci%C3%B3n%20-%20Semana%2014.PNG)
 
 ![Imagen](https://github.com/Practicum42-MP-20201/actividad6-planificacionessemanales-JennyPereira/blob/master/1.PNG)
